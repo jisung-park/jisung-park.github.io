@@ -1,6 +1,18 @@
 - role: Program Committee
+  organization: International Symposium on Computer Architecture (ISCA)
+  period: 2027 (Area Chair), 2026
+
+- role: Program Committee
+  organization: USENIX Conference on File and Storage Technologies (FAST)
+  period: 2028
+
+- role: Program Committee
   organization: International Symposium on High-Performance Computer Architecture (HPCA)
   period: 2025-2027
+
+- role: Technical Program Committee
+  organization: Design Automation Conference (DAC)
+  period: 2023-2027
 
 - role: Technical Program Committee
   organization: Design, Automation and Test in Europe Conference (DATE)
@@ -9,14 +21,6 @@
 - role: Program Committee
   organization: International Symposium on Microarchitecture (MICRO)
   period: 2026, 2025
-  
-- role: Program Committee
-  organization: International Symposium on Computer Architecture (ISCA)
-  period: 2026
-
-- role: Technical Program Committee
-  organization: Design Automation Conference (DAC)
-  period: 2023-2026
 
 - role: Program Committee
   organization: ACM Workshop on Hot Topics in Storage and File Systems (HotStorage)
