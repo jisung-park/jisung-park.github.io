@@ -59,7 +59,7 @@
   year: 2026
   month: June
   venue: IEEE CAL
-  etc:
+  etc: <b><font color="red">Selected as one of three Best of CAL 2026 papers to be presented at HPCA 2027</font></b>
 
 - title: 'RevaMp3D: Architecting the Processor Core and Cache Hierarchy for Systems with Monolithically-Integrated Logic and Memory'
   authors: Nika Mansouri Ghiasi, Mohammad Sadrosadati, Geraldo Oliveira, Konstantinos Kanellopoulos, Rachata Ausavarungnirun, Juan Gómez Luna, João Ferreira, Jeremie S. Kim, Christina Giannoula, Nandita Vijaykumar, <ins>**Jisung Park**</ins>, and Onur Mutlu
