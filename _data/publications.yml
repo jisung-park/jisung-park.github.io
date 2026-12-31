@@ -1,3 +1,21 @@
+- title: 'Accelerating End-Host Networking for CXL-NICs'
+  authors: Jeongmin Hong, Sung Wook Kang, Junyong Koh, Okkyun Woo, Gwanhong Park, <ins>**Jisung Park**</ins>, Youngjin Kwon, Hyokeun Lee, and Gwangsun Kim
+  book: Proceedings of the 33rd IEEE International Symposium on High-Performance Computer Architecture
+  place: Salt Lake City, UT, USA
+  year: 2027
+  month: March
+  venue: HPCA
+  etc: To appear
+
+- title: 'CertiFlash: A Formal Verification Framework for Flash Translation Layers in Computational Solid State Drives'
+  authors: Harshita Gupta, Mayank Kabra, Rakesh Nadig, Nika Mansouri Ghiasi, Sahand Divsalar, Nisa Bostanci, Ataberk Olgun, Konstantinos Kanellopoulos, <ins>**Jisung Park**</ins>, Haiyu Mao, Abdullah Giray Yaglikci, Mohammad Sadrosadati, and Onur Mutlu
+  book: Proceedings of the 25th USENIX Conference on File and Storage Technologies
+  place: Renton, WA, USA
+  year: 2027
+  month: February
+  venue: FAST
+  etc: To appear
+  
 - title: 'Beyond Static Policies: Dynamic-PRAC for Balanced and Efficient Rowhammer Mitigation'
   authors: Jeonghyun Lee, Minwoo Ahn, <ins>**Jisung Park**</ins>, Jinkyu Jeong
   book: Proceedings of the 31st ACM/IEEE International Symposium on Low Power Electronics and Design
